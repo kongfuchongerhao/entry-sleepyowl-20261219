@@ -11,6 +11,7 @@ stderr if the picture ever drifts past the gate limits (PNG,
 <=1 MiB, <=1024x1024).
 """
 
+# Entrypoint: ship the picture, guard the gate limits.
 import os
 import shutil
 import struct
